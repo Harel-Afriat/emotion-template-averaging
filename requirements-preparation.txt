@@ -1,0 +1,3 @@
+# Original partitioning environment, Python 3.9.13
+numpy==1.24.3
+scikit-learn==1.1.3

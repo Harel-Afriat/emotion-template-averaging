@@ -1,0 +1,7 @@
+# Training environment, Python 3.10.22. Choose the torch wheel for your device.
+-r requirements.txt
+scikit-learn==1.7.2
+torch==2.11.0
+transformers==4.57.1
+# Host memory logging. Its original version was not recorded.
+psutil

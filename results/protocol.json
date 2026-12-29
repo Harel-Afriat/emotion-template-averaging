@@ -1,0 +1,81 @@
+{
+  "models": [
+    "google-bert/bert-base-uncased",
+    "distilbert/distilbert-base-uncased",
+    "digitalepidemiologylab/covid-twitter-bert-v2"
+  ],
+  "emotions": [
+    "sadness",
+    "joy",
+    "fear",
+    "anger"
+  ],
+  "methods": [
+    "Direct-4",
+    "Single-1",
+    "Single-2",
+    "Single-3",
+    "Mean-3"
+  ],
+  "class_counts_by_fold": [
+    [
+      61,
+      60,
+      61,
+      61
+    ],
+    [
+      60,
+      61,
+      61,
+      61
+    ],
+    [
+      60,
+      61,
+      61,
+      60
+    ],
+    [
+      61,
+      61,
+      60,
+      60
+    ],
+    [
+      61,
+      60,
+      60,
+      61
+    ]
+  ],
+  "source_csv_sha256": "6a44126c6dfc8daac63e21ab96ea258251556a34819dfd4b3ce3e82696509512",
+  "partitions_sha256": "8b5f3c9ecdf7ffc50e8626934efb5bd4ce0ef16ee7297c349cc491f82373ea4b",
+  "preparation": {
+    "numpy": "1.24.3",
+    "scikit-learn": "1.1.3"
+  },
+  "revisions": {
+    "google-bert/bert-base-uncased": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "distilbert/distilbert-base-uncased": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "digitalepidemiologylab/covid-twitter-bert-v2": "b113bc3c2590d7b32ed62603fe1ebe32e1e5beee"
+  },
+  "environment": {
+    "hardware": {
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "gpu_bytes": 25298141184,
+      "cpu": "x86_64",
+      "logical_cpus": 64,
+      "ram_bytes": 540087029760,
+      "cuda": "12.8",
+      "precision": "torch.bfloat16"
+    },
+    "versions": {
+      "numpy": "2.2.6",
+      "torch": "2.11.0+cu128",
+      "transformers": "4.57.1",
+      "scikit-learn": "1.7.2",
+      "python": "3.10.22"
+    }
+  }
+}

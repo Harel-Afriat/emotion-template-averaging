@@ -1,0 +1,24 @@
+# Local data, model files and generated outputs
+/data/
+/runs/
+/exports/
+*.csv
+*.xlsx
+*.bin
+*.pt
+*.pth
+*.safetensors
+**/heldout.json
+**/manifest.json
+**/audit.json
+/reproduced.json
+*.tmp
+.venv*/
+.env*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
